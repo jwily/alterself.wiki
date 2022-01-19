@@ -1,0 +1,30 @@
+# Feature List
+
+## Characters
+* Create a character with automated calculations
+* Edit and save changes to a character with minimal button presses
+* Copy a character for new campaigns
+* Delete a character when no longer required
+* Explore one's roster of characters on a single page
+
+### Items
+* Add an item with its name and description to any character to be displayed in inventory
+* Edit and delete item information as necessary
+
+### Features and Traits
+* Add a feature or trait with its name and description to any character to be displayed in features and traits
+* Edit and delete features or traits as necessary
+
+### Proficiencies
+* Add a proficiency with its name and description to any character to be displayed in under proficiencies
+* Edit and delete proficiency as necessary
+
+To be added in future:
+## Campaigns
+* Create a new campaign and invite others' characters to join
+* Edit a campaign's name and description with ease
+* Generate codes with which users may invite others' characters or join others' campaigns
+
+## Spells
+* Create a spell to be displayed in a character's spell list
+* Edit and delete spells as necessary
