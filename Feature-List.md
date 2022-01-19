@@ -3,12 +3,13 @@
 * Sign in with credentials in order to use site's features
 * Log out of session
 
-## Characters
+## Characters Sheet
 * Create a character with automated calculations
 * Edit and save changes to a character with minimal button presses
 * Copy a character for new campaigns
 * Delete a character when no longer required
 * Explore one's roster of characters on a single page
+At the time, character sheets will be limited in scope to reduce the complexity of the project in meeting App Academy's minimum passing requirements. Character sheets will be expanded to reflect the totality of information found in 5th Edition Dungeons and Dragons character sheets in the near future.
 
 ### Items
 * Add an item with its name and description to any character to be displayed in inventory
