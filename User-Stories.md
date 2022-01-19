@@ -33,3 +33,25 @@ _As a logged in sure, I want to delete a character should I no longer wish to pl
 * Delete buttons are available to the user both on the character roster grid and on individual character pages
 * Upon clicking delete, a modal will display prompting users to enter the name of their character to confirm deletion
 * Upon deletion, users are redirected to their roster
+
+## Features and Traits
+_As a logged in user viewing a character sheet, I want to be able to view the details of a feature or trait to remind myself of that feature or trait's functionality_
+* By default, features and traits will be sorted alphabetically within the features and traits pane
+* By default, features and traits will be displayed by name only, truncated with ellipses should the name be particularly long
+* Upon clicking a feature or trait's name, the feature or trait will expand to display its description
+* Clicking upon the feature or trait's name once more will close the description
+
+_As a logged in user viewing a character sheet, I want to be able to add features and traits to the character to accurately reflect the character's capabilities given their lifespan in a campaign_
+* A plus icon button, when clicked, will open up a form that prompts users to input a name and description for a feature or trait
+* Upon clicking the add button or pressing Return on the keyboard, the new feature or trait will be added to a character's list of features and traits
+* If a name was not given, an error message will render prompting users to input a name
+
+_As a logged in user viewing a character sheet, I want to be able to edit a feature or trait to accurately reflect the character's capabilities given their lifespan in a campaign_
+* Each feature or trait will have an associated edit icon next to their name
+* When the edit icon is clicked, a form identical to that of the creation process will render
+* The form is submitted in the same manner as that of the creation process
+
+_As a logged in user viewing a character sheet, I want to be able to delete a feature or trait to accurately reflect the character's capabilities given their lifespan in a campaign_
+* Each feature or trait will have an associated delete icon next to their name
+* When the delete icon is clicked, a prompt will render at the top of the feature and list pane asking users to confirm deletion
+* Upon confirmation of deletion, the feature or trait will be removed from the character sheet
