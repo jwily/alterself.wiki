@@ -1,5 +1,10 @@
 # Feature List
 
+## Users
+* Sign up as a new user
+* Sign in with credentials in order to use site's features
+* Log out of session
+
 ## Characters
 * Create a character with automated calculations
 * Edit and save changes to a character with minimal button presses
