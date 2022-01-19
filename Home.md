@@ -1,0 +1,1 @@
+Welcome to Alter Self, a Dungeons and Dragons character and campaign manager designed to ease new players into the world of role-playing.
