@@ -26,11 +26,11 @@
 * Add a feature or trait with its name and description to any character to be displayed in features and traits
 * Edit and delete features or traits as necessary
 
+### Spells
+* Create a spell to be displayed in a character's spell list
+* Edit and delete spells as necessary
+
 ## Campaigns
 * Create a new campaign and invite others' characters to join
 * Edit a campaign's name and description with ease
 * Generate codes with which users may invite others' characters or join others' campaigns
-
-## Spells
-* Create a spell to be displayed in a character's spell list
-* Edit and delete spells as necessary
