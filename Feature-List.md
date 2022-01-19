@@ -1,5 +1,3 @@
-# Feature List
-
 ## Users
 * Sign up as a new user
 * Sign in with credentials in order to use site's features
