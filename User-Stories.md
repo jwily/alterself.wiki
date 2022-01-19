@@ -17,7 +17,7 @@
 
 ## Characters
 ### As a logged in user, I want to view all of my created characters so that I can easily navigate to any individual character
-* Upon navigating to the characters roster page, users will be greeted by a grid of character icons featuring either the character's user-assigned image or the first letter of their name
+* Upon navigating to the characters roster page, users will be greeted by a grid of character icons featuring either the character's user-assigned image or the first letter of the character's name
 * Upon clicking a character's icon, users will be redirected to the individual character's character sheet
 * Characters will by default be sorted by when they were last updated
 
