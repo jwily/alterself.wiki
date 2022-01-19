@@ -1,4 +1,4 @@
-Welcome to AlterSelf, a Dungeons and Dragons character and campaign manager designed to ease new players into the world of role-playing.
+Welcome to AlterSelf, a Dungeons and Dragons character and campaign manager designed to ease new players into the world of role-playing. Design principles include minimalistic interface, un-intrusive yet instructive styling, and an emphasis on use of the imagination.
 
 ## Contents
 
