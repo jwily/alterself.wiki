@@ -1,5 +1,5 @@
 ## Authentication
-**As a new user, I want to sign in so that I might access the site's features**
+_As a new user, I want to sign in so that I might access the site's features_
 * The sign up form can be accessed by either a sign up button in the nav bar
 * The sign up form prompts user to input first name, last name, username, email address, password, and confirm password
 * Errors due to invalid or missing inputs are displayed to the right of the sign up form upon clicking submit
