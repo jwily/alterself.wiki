@@ -3,4 +3,4 @@ Welcome to AlterSelf, a Dungeons and Dragons character and campaign manager desi
 ## Contents
 
 * [Feature List](https://github.com/jwily/alterself/wiki/Feature-List)
-* [Feature List](https://github.com/jwily/alterself/wiki/Wireframes)
+* [Wireframes](https://github.com/jwily/alterself/wiki/Wireframes)
