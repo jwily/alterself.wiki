@@ -22,7 +22,8 @@
 * Add a proficiency with its name and description to any character to be displayed in under proficiencies
 * Edit and delete proficiency as necessary
 
-To be added in future:
+
+_To be added in future:_
 ## Campaigns
 * Create a new campaign and invite others' characters to join
 * Edit a campaign's name and description with ease
