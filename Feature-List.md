@@ -24,7 +24,7 @@
 
 ***
 
-To be added:
+**To be added:**
 
 ## Campaigns
 * Create a new campaign and invite others' characters to join
