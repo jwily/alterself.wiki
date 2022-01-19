@@ -12,7 +12,7 @@
 
 ### Proficiencies
 * Add a proficiency with its name and description to any character to be displayed in under proficiencies
-* Edit and delete proficiency as necessary
+* Edit and delete proficiencies as necessary
 
 ***
 
@@ -20,7 +20,7 @@
 
 ### Items
 * Add an item with its name and description to any character to be displayed in inventory
-* Edit and delete item information as necessary
+* Edit and delete items as necessary
 
 ### Features and Traits
 * Add a feature or trait with its name and description to any character to be displayed in features and traits
