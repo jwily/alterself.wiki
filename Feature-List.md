@@ -14,10 +14,6 @@
 * Add a feature or trait with its name and description to any character to be displayed in features and traits
 * Edit and delete features or traits as necessary
 
-***
-
-**To be added:**
-
 ### Items
 * Add an item with its name and description to any character to be displayed in inventory
 * Edit and delete items as necessary
@@ -25,6 +21,10 @@
 ### Proficiencies
 * Add a proficiency with its name and description to any character to be displayed in under proficiencies
 * Edit and delete proficiencies as necessary
+
+***
+
+**To be added:**
 
 ### Spells
 * Create a spell to be displayed in a character's spell list
